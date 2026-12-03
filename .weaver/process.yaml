@@ -1,0 +1,10 @@
+# Starting process for a repository using status labels. Review before adopting.
+version: 1
+columns:
+  source: labels
+evidence:
+  pull-request: required
+  closing-pull-request: true
+  exceptions: true
+stale:
+  idle-days: 14
