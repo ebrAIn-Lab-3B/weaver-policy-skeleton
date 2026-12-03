@@ -1,6 +1,7 @@
 ---
 id: TASK-100
 type: task
+status: draft
 title: Add the welcome message
 requirement: REQ-100
 criteria: [AC-001]

@@ -1,6 +1,7 @@
 ---
 id: TASK-001
 type: task
+status: draft
 title: Replace with task title
 requirement: REQ-001
 criteria: [AC-001]
